@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Образец отчёта: Аудит SEO + GEO (Точка А) | АНТИСБОЙ</title>
+  <meta name="description" content="Образец отчёта аудита SEO + GEO от Антисбой: таблица замеров в Алисе Нейро, ChatGPT и Perplexity, карта внешних источников, техаудит и ТЗ для команды.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://antisboy.ru/sample/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F201B'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23E07A38' font-family='Georgia,serif' font-weight='700' font-size='20'%3E%D0%90%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=PT+Serif:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --mint: #EBF3EF;
+      --mint-border: #D2E2DA;
+      --surface: #FFFFFF;
+      --dark: #0F201B;
+      --dark-card: #162D26;
+      --text: #18181B;
+      --muted: #52525B;
+      --accent: #C2590A;
+      --border: #E4E4E7;
+      --ok: #15803D;
+      --ok-bg: #ECFDF3;
+      --err: #B91C1C;
+      --err-bg: #FEF2F2;
+      --warn: #A16207;
+      --warn-bg: #FEFCE8;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+
+    .sheet {
+      max-width: 960px;
+      margin: 28px auto 56px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .demo-ribbon {
+      background-color: var(--warn-bg);
+      color: var(--warn);
+      border-bottom: 1px solid #FDE68A;
+      padding: 10px 28px;
+      font-size: 13px;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .print-btn {
+      background-color: var(--dark);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 6px;
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .cover {
+      background-color: var(--dark);
+      color: #F4F4F0;
+      padding: 36px 36px 32px;
+      border-bottom: 3px solid var(--accent);
+    }
+
+    .cover-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 22px;
+      font-size: 13px;
+      color: #B5C4BE;
+      flex-wrap: wrap;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 7px;
+      background-color: #D96218;
+      color: #FFFFFF;
+      font-family: 'PT Serif', Georgia, serif;
+      font-weight: 700;
+      font-size: 19px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-family: 'PT Serif', Georgia, serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: #FFFFFF;
+      letter-spacing: 0.02em;
+      line-height: 1.1;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 11px;
+      color: #B5C4BE;
+      margin-top: 2px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'PT Serif', Georgia, serif;
+      font-weight: 700;
+      margin-top: 0;
+    }
+
+    .cover h1 {
+      font-size: 32px;
+      line-height: 1.18;
+      margin-bottom: 10px;
+      color: #FFFFFF;
+    }
+
+    .cover-sub {
+      color: #B5C4BE;
+      font-size: 15px;
+      margin-bottom: 0;
+    }
+
+    .content {
+      padding: 32px 36px 40px;
+    }
+
+    h2 {
+      font-size: 22px;
+      margin-top: 34px;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2:first-child {
+      margin-top: 0;
+    }
+
+    p { margin-top: 0; margin-bottom: 12px; }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .kpi {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+
+    .kpi-val {
+      font-family: 'PT Serif', Georgia, serif;
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 4px;
+    }
+
+    .kpi-lbl {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    .c-err { color: var(--err); }
+    .c-ok { color: var(--ok); }
+    .c-warn { color: var(--warn); }
+
+    .summary-box {
+      background-color: var(--mint);
+      border: 1px solid var(--mint-border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 8px;
+    }
+
+    .summary-box strong {
+      color: var(--dark);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin: 14px 0 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      text-align: left;
+    }
+
+    th, td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    th {
+      background-color: #F4F5F3;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    td { color: var(--muted); }
+    td strong { color: var(--text); }
+
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+
+    .tag-err { background-color: var(--err-bg); color: var(--err); }
+    .tag-ok { background-color: var(--ok-bg); color: var(--ok); }
+    .tag-warn { background-color: var(--warn-bg); color: var(--warn); }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .box {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+    }
+
+    .box h3 {
+      font-size: 17px;
+      margin-bottom: 10px;
+    }
+
+    ul.clean {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    ul.clean li {
+      margin-bottom: 7px;
+      color: var(--muted);
+    }
+
+    ul.clean li strong { color: var(--text); }
+
+    .next-box {
+      margin-top: 28px;
+      background-color: var(--dark);
+      color: #F4F4F0;
+      border-radius: 12px;
+      padding: 22px 24px;
+    }
+
+    .next-box h3 {
+      color: #FFFFFF;
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    .next-box p {
+      color: #B5C4BE;
+      margin-bottom: 8px;
+    }
+
+    .next-box p:last-child { margin-bottom: 0; }
+
+    .foot {
+      padding: 18px 36px;
+      background-color: #F4F5F3;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    @media (max-width: 720px) {
+      .sheet { margin: 0; border-radius: 0; border: none; }
+      .cover, .content, .foot { padding-left: 18px; padding-right: 18px; }
+      .kpi-grid, .grid-2 { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      body { background: #FFFFFF; }
+      .sheet { margin: 0; border: none; border-radius: 0; max-width: 100%; }
+      .demo-ribbon { display: none; }
+      .cover, .next-box, .summary-box, th, .tag {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+  <script>(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t);a=e.getElementsByTagName(t)[0];k.async=1;k.src=r;a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");ym(113901349,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:false});</script>
+</head>
+<body>
+  <div class="sheet">
+    <div class="demo-ribbon">
+      <span><a href="/" style="color:inherit;text-decoration:none;margin-right:12px;">← На главную</a> · ОБРАЗЕЦ ФОРМАТА ОТЧЁТА</span>
+      <button type="button" class="print-btn" onclick="window.print()">Сохранить в PDF</button>
+    </div>
+
+    <div class="cover">
+      <div class="cover-top">
+        <div class="brand-lockup">
+          <span class="brand-mark">А</span>
+          <span class="brand-text">
+            <strong>АНТИСБОЙ</strong>
+            <span>SEO + GEO + быстрые сайты</span>
+          </span>
+        </div>
+        <span>Отчёт «Точка А» · Дата замера: 26.12.2026</span>
+      </div>
+      <h1>Аудит видимости в&nbsp;поиске и&nbsp;ИИ: клиника «Дента-Пример» (Москва)</h1>
+      <p class="cover-sub">Проверено: 15 коммерческих запросов x 2 прогона в&nbsp;3 нейросетях (90 ответов) + техаудит сайта + внешний контур</p>
+    </div>
+
+    <div class="content">
+      <h2>1. Главные цифры на&nbsp;один взгляд</h2>
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-val c-err">11%</div>
+          <div class="kpi-lbl">доля упоминаний бренда в&nbsp;ответах ИИ (10 из 90)</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val c-err">4.9 сек</div>
+          <div class="kpi-lbl">загрузка главной на&nbsp;телефоне (красная зона)</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val c-warn">4 сбоя</div>
+          <div class="kpi-lbl">критичных ошибки в&nbsp;разметке, CMS и&nbsp;структуре</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val c-ok">74%</div>
+          <div class="kpi-lbl">ссылок ИИ в&nbsp;нише ведут на&nbsp;2ГИС, ПроДокторов и&nbsp;обзоры</div>
+        </div>
+      </div>
+
+      <div class="summary-box">
+        <strong>Главный вывод:</strong> ваш сайт получает часть трафика из&nbsp;классического Яндекса по&nbsp;брендовым запросам, но&nbsp;почти невидим в&nbsp;коммерческих ответах Алисы Нейро и&nbsp;ChatGPT. Причины две: на&nbsp;страницах услуг нет таблиц цен и&nbsp;валидной разметки JSON-LD, а&nbsp;карточки на&nbsp;2ГИС и&nbsp;ПроДокторов не&nbsp;обновлялись с&nbsp;2024 года.
+      </div>
+
+      <h2>2. Таблица замера «Точка А» (фрагмент из&nbsp;15 запросов)</h2>
+      <p>Каждый запрос прогоняется 2 раза в&nbsp;каждой нейросети, чтобы убрать случайность ответа. Полная таблица из&nbsp;15 запросов передаётся в&nbsp;Google Sheet вместе с&nbsp;5-10 показательными скриншотами.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Запрос клиента</th>
+              <th>Алиса Нейро</th>
+              <th>ChatGPT Search</th>
+              <th>Perplexity</th>
+              <th>Кого советуют вместо вас</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Имплантация зубов под&nbsp;ключ в&nbsp;Москве: цены и&nbsp;клиники</strong></td>
+              <td><span class="tag tag-err">Нет (0/2)</span></td>
+              <td><span class="tag tag-err">Нет (0/2)</span></td>
+              <td><span class="tag tag-err">Нет (0/2)</span></td>
+              <td>Сеть А, Клиника Б (цитаты с&nbsp;таблиц цен и&nbsp;2ГИС)</td>
+            </tr>
+            <tr>
+              <td><strong>Какие импланты лучше: Straumann или Osstem?</strong></td>
+              <td><span class="tag tag-err">Нет (0/2)</span></td>
+              <td><span class="tag tag-err">Нет (0/2)</span></td>
+              <td><span class="tag tag-err">Нет (0/2)</span></td>
+              <td>Статья Клиники В (есть сравнительная таблица)</td>
+            </tr>
+            <tr>
+              <td><strong>Стоматология рядом с&nbsp;метро [Район] с&nbsp;хорошими отзывами</strong></td>
+              <td><span class="tag tag-warn">1 из 2</span></td>
+              <td><span class="tag tag-err">Нет (0/2)</span></td>
+              <td><span class="tag tag-warn">1 из 2</span></td>
+              <td>Яндекс Карты и&nbsp;2ГИС (у&nbsp;конкурента заполнены цены)</td>
+            </tr>
+            <tr>
+              <td><strong>Дента-Пример отзывы и&nbsp;стоимость имплантации</strong></td>
+              <td><span class="tag tag-ok">Есть (2/2)</span></td>
+              <td><span class="tag tag-warn">Путает цены</span></td>
+              <td><span class="tag tag-ok">Есть (2/2)</span></td>
+              <td>Цены взяты со&nbsp;старого агрегатора 2024 года</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. Откуда нейросети берут ответы в&nbsp;вашей нише (Citation Map)</h2>
+      <p>Из 90 проанализированных ответов ИИ 74% ссылок вели не&nbsp;на&nbsp;сайты клиник напрямую, а&nbsp;на&nbsp;сторонние источники. Вот топ-5 площадок, где нужно навести порядок в&nbsp;первую очередь:</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Площадка-источник</th>
+              <th>Доля цитат</th>
+              <th>Состояние вашего профиля</th>
+              <th>Что делаем</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>2ГИС и&nbsp;Яндекс Бизнес</strong></td>
+              <td>32%</td>
+              <td><span class="tag tag-warn">Нет прайса услуг</span></td>
+              <td>Заполнить услуги, цены «от», фото и&nbsp;ответы на&nbsp;отзывы</td>
+            </tr>
+            <tr>
+              <td><strong>ПроДокторов</strong></td>
+              <td>21%</td>
+              <td><span class="tag tag-err">Старый список врачей</span></td>
+              <td>Обновить карточки врачей и&nbsp;специализацию</td>
+            </tr>
+            <tr>
+              <td><strong>Собственные сайты клиник</strong></td>
+              <td>26%</td>
+              <td><span class="tag tag-err">Нет таблиц и&nbsp;FAQ</span></td>
+              <td>Пересобрать 5 главных страниц услуг под&nbsp;факты и&nbsp;цены</td>
+            </tr>
+            <tr>
+              <td><strong>Профильные обзоры (VC / Дзен / СМИ)</strong></td>
+              <td>14%</td>
+              <td><span class="tag tag-err">Нет упоминаний</span></td>
+              <td>Выпустить 2 экспертных разбора с&nbsp;учётом маркировки ERID</td>
+            </tr>
+            <tr>
+              <td><strong>Отзовики (IRecommend, Otzovik)</strong></td>
+              <td>7%</td>
+              <td><span class="tag tag-ok">Есть 6 отзывов</span></td>
+              <td>Дать официальные ответы от&nbsp;лица клиники</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>4. Технический и&nbsp;контентный аудит сайта</h2>
+      <div class="grid-2">
+        <div class="box">
+          <h3>Техническая база и&nbsp;CMS</h3>
+          <ul class="clean">
+            <li><strong>Платформа (CMS):</strong> WordPress <span class="tag tag-ok">Допуск ОК</span> (можем внедрять сами без программиста).</li>
+            <li><strong>Скорость на&nbsp;телефоне:</strong> 4.9 сек <span class="tag tag-err">Сбой</span> (тяжёлые фото 3.5 МБ и&nbsp;лишние скрипты).</li>
+            <li><strong>Доступ для&nbsp;ботов (robots.txt):</strong> открыт для&nbsp;Яндекса и&nbsp;Google, но&nbsp;отсутствует /llms.txt <span class="tag tag-warn">Доработать</span>.</li>
+            <li><strong>Микроразметка JSON-LD:</strong> только базовая Organization; нет MedicalClinic, Service и&nbsp;FAQPage <span class="tag tag-err">Сбой</span>.</li>
+          </ul>
+        </div>
+
+        <div class="box">
+          <h3>Контент 5 главных страниц</h3>
+          <ul class="clean">
+            <li><strong>Первый экран:</strong> общие слова без&nbsp;прямого ответа на&nbsp;вопрос клиента <span class="tag tag-err">Сбой</span>.</li>
+            <li><strong>Цены и&nbsp;сроки:</strong> спрятаны в&nbsp;PDF-прайсе, который поисковики и&nbsp;ИИ не&nbsp;цитируют <span class="tag tag-err">Сбой</span>.</li>
+            <li><strong>Блок FAQ:</strong> отсутствует на&nbsp;4 из&nbsp;5 страниц услуг <span class="tag tag-err">Сбой</span>.</li>
+            <li><strong>Доверие и&nbsp;эксперты:</strong> нет привязки врачей и&nbsp;лицензии к&nbsp;конкретным страницам услуг <span class="tag tag-warn">Доработать</span>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>5. План действий на&nbsp;90 дней (по приоритету)</h2>
+      <div class="grid-2">
+        <div class="box">
+          <h3>Дни 1-14 (Быстрый фундамент)</h3>
+          <ul class="clean">
+            <li><strong>1. Скорость:</strong> сжать изображения в&nbsp;WebP, убрать лишние скрипты (цель: до&nbsp;1.5 сек).</li>
+            <li><strong>2. Разметка:</strong> внедрить валидный JSON-LD (MedicalClinic, Service, FAQPage) и&nbsp;/llms.txt.</li>
+            <li><strong>3. 5 страниц услуг:</strong> вытащить цены из&nbsp;PDF в&nbsp;HTML-таблицы, добавить прямой ответ и&nbsp;FAQ.</li>
+            <li><strong>4. Карточки:</strong> синхронизировать прайс и&nbsp;услуги в&nbsp;2ГИС и&nbsp;Яндекс Бизнесе.</li>
+          </ul>
+        </div>
+
+        <div class="box">
+          <h3>Дни 15-90 (Рост и&nbsp;замер)</h3>
+          <ul class="clean">
+            <li><strong>5. Профильный каталог:</strong> обновить карточки врачей и&nbsp;услуг на&nbsp;ПроДокторов.</li>
+            <li><strong>6. Сравнительные страницы:</strong> выпустить 3-4 разбора («Straumann vs Osstem», «Этапы и&nbsp;сроки»).</li>
+            <li><strong>7. Контрольный замер (день 45):</strong> повторно прогнать те&nbsp;же 15 запросов и&nbsp;сравнить «Точку А» с&nbsp;«Точкой Б» + трафик в&nbsp;Метрике.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>6. Техническое задание вашей команде или&nbsp;SEO-подрядчику</h2>
+      <p>Чтобы аудит не&nbsp;лёг в&nbsp;стол, в&nbsp;конце каждого отчёта идёт готовый пакет задач, который можно сразу передать разработчику, контент-менеджеру или&nbsp;текущему SEO-подрядчику.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Блок ТЗ</th>
+              <th>Исполнитель</th>
+              <th>Что именно сделать</th>
+              <th>Как проверить приёмку</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Скорость и&nbsp;доступ ботов</strong></td>
+              <td>Разработчик</td>
+              <td>Перевести фото в&nbsp;WebP, убрать блокирующие скрипты, открыть robots.txt для&nbsp;ИИ-ботов, разместить /llms.txt</td>
+              <td>PageSpeed Mobile в&nbsp;зелёной зоне, /llms.txt отдаёт HTTP 200</td>
+            </tr>
+            <tr>
+              <td><strong>2. Схема данных JSON-LD</strong></td>
+              <td>Разработчик</td>
+              <td>Вставить готовые валидные блоки MedicalClinic, Service и&nbsp;FAQPage из&nbsp;приложения к&nbsp;отчёту на&nbsp;5 страниц услуг</td>
+              <td>0 ошибок в&nbsp;Schema Validator и&nbsp;Google Rich Results Test</td>
+            </tr>
+            <tr>
+              <td><strong>3. Структура 5 страниц услуг</strong></td>
+              <td>Контент / SEO</td>
+              <td>Перенести цены из&nbsp;PDF в&nbsp;HTML-таблицы, добавить прямой ответ в&nbsp;первый блок, 5-7 вопросов FAQ и&nbsp;блок врача</td>
+              <td>Цены и&nbsp;ответы видны в&nbsp;исходном HTML без&nbsp;скачивания PDF</td>
+            </tr>
+            <tr>
+              <td><strong>4. Внешние карточки</strong></td>
+              <td>Маркетолог</td>
+              <td>Синхронизировать название, услуги, цены «от» и&nbsp;ссылки в&nbsp;2ГИС, Яндекс Бизнесе и&nbsp;ПроДокторов</td>
+              <td>Единые данные на&nbsp;сайте и&nbsp;всех 3 площадках без&nbsp;расхождений</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="next-box">
+        <h3>Два варианта следующего шага</h3>
+        <p><strong>Вариант 1:</strong> вы забираете этот отчёт и&nbsp;таблицу запросов и&nbsp;передаёте план правок своей команде или SEO-подрядчику.</p>
+        <p><strong>Вариант 2:</strong> мы внедряем весь блок «Дни 1-14» под&nbsp;ключ в&nbsp;формате «Антисбой: Фундамент» (65 000 ₽). Если стартуем в&nbsp;течение 14 дней, оплаченные 25 000 ₽ за&nbsp;аудит полностью засчитываются в&nbsp;стоимость (доплата составит 40 000 ₽).</p>
+      </div>
+    </div>
+
+    <div class="foot">
+      <span>АНТИСБОЙ · antisboy.ru · Telegram: @Svroum</span>
+      <span>ИП Румянцев С.С. · ИНН 402807838797 · ОГРНИП 325400000062800</span>
+    </div>
+  </div>
+</body>
+</html>
