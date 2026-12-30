@@ -508,9 +508,9 @@
     }
 
     .hero-cta-note {
-      max-width: 240px;
-      font-size: 13.5px;
-      line-height: 1.42;
+      max-width: 260px;
+      font-size: 14px;
+      line-height: 1.45;
       color: var(--muted-on-dark);
       margin: 0;
     }
@@ -816,14 +816,14 @@
       background-color: var(--surface);
       border: 1px solid rgba(7, 17, 14, 0.10);
       border-radius: 16px;
-      overflow-x: auto;
+      overflow: hidden;
       box-shadow: var(--shadow-soft);
     }
 
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 15px;
+      font-size: 16px;
       text-align: left;
     }
 
@@ -913,7 +913,7 @@
 
     .step-row p {
       margin-bottom: 0;
-      font-size: 15px;
+      font-size: 16px;
       color: var(--muted);
     }
 
@@ -955,12 +955,12 @@
 
     .promo-inner p {
       color: var(--muted-on-dark);
-      font-size: 15px;
+      font-size: 16px;
     }
 
     .promo-inner ul.clean-list {
       color: var(--text-on-dark);
-      font-size: 15px;
+      font-size: 16px;
       margin-bottom: 0;
     }
 
@@ -984,7 +984,7 @@
     }
 
     .promo-sub {
-      font-size: 13px;
+      font-size: 14px;
       color: var(--muted-on-dark);
       margin-bottom: 4px;
     }
@@ -1063,7 +1063,7 @@
     }
 
     .excluded {
-      font-size: 13px;
+      font-size: 14px;
       color: var(--muted);
       margin-bottom: 16px;
       line-height: 1.48;
@@ -1132,7 +1132,7 @@
 
     .review-author {
       font-family: var(--font-mono);
-      font-size: 13px;
+      font-size: 14px;
       color: var(--muted);
       margin-bottom: 0;
     }
@@ -1211,8 +1211,9 @@
       background-color: var(--surface);
       border: 1px solid rgba(7, 17, 14, 0.09);
       border-radius: 14px;
-      padding: 20px 24px;
+      padding: 0;
       margin-bottom: 12px;
+      overflow: hidden;
       box-shadow: 0 4px 14px rgba(7, 17, 14, 0.04);
       transition: border-color 0.2s var(--ease-fluid);
     }
@@ -1235,7 +1236,8 @@
       justify-content: space-between;
       align-items: center;
       gap: 16px;
-      min-height: 32px;
+      min-height: 56px;
+      padding: 16px 30px 16px 24px;
       user-select: none;
     }
 
@@ -1246,6 +1248,7 @@
     .faq-plus {
       width: 30px;
       height: 30px;
+      margin-right: 6px;
       border-radius: 999px;
       background-color: var(--bg-mint);
       color: var(--dark);
@@ -1263,7 +1266,7 @@
     }
 
     details.faq-item .faq-answer {
-      margin-top: 14px;
+      margin: 0 24px 20px;
       padding-top: 14px;
       border-top: 1px solid rgba(7, 17, 14, 0.08);
       font-size: 16px;
@@ -1285,6 +1288,7 @@
       color: var(--text);
       border-radius: 16px;
       padding: 30px;
+      overflow: hidden;
       box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95);
     }
 
@@ -1355,13 +1359,13 @@
     }
 
     .deliverables-text {
-      font-size: 13.5px;
-      line-height: 1.48;
+      font-size: 14px;
+      line-height: 1.5;
       color: var(--muted);
       margin: 0;
     }
 
-    /* Tear-off perforation line */
+    /* Tear-off perforation line (strictly inside card, zero horizontal overflow) */
     .sheet-perforation {
       position: relative;
       height: 1px;
@@ -1374,18 +1378,19 @@
       content: "";
       position: absolute;
       top: -8px;
-      width: 16px;
+      width: 8px;
       height: 16px;
-      border-radius: 50%;
       background-color: var(--dark);
     }
 
     .sheet-perforation::before {
-      left: -8px;
+      left: 0;
+      border-radius: 0 8px 8px 0;
     }
 
     .sheet-perforation::after {
-      right: -8px;
+      right: 0;
+      border-radius: 8px 0 0 8px;
     }
 
     .form-group {
@@ -1434,10 +1439,11 @@
 
     .tg-preview-text {
       font-family: var(--font-mono);
-      font-size: 12.5px;
+      font-size: 14px;
       line-height: 1.5;
       color: var(--text);
       white-space: pre-wrap;
+      overflow-wrap: anywhere;
       margin: 0;
     }
 
@@ -1617,6 +1623,72 @@
         margin: 16px -22px;
       }
 
+      /* Mobile stacked cards for comparison table (R3) */
+      .table-wrap {
+        background: transparent;
+        border: none;
+        box-shadow: none;
+        overflow: visible;
+      }
+
+      .table-wrap table,
+      .table-wrap tbody,
+      .table-wrap tr,
+      .table-wrap td {
+        display: block;
+        width: 100%;
+      }
+
+      .table-wrap thead {
+        display: none;
+      }
+
+      .table-wrap tr {
+        background-color: var(--surface);
+        border: 1px solid rgba(7, 17, 14, 0.10);
+        border-radius: 14px;
+        margin-bottom: 14px;
+        overflow: hidden;
+        box-shadow: var(--shadow-soft);
+      }
+
+      .table-wrap tr:last-child {
+        margin-bottom: 0;
+      }
+
+      .table-wrap td {
+        padding: 14px 16px;
+        border-bottom: 1px solid rgba(7, 17, 14, 0.08);
+      }
+
+      .table-wrap td:last-child {
+        border-bottom: none;
+      }
+
+      .table-wrap td[data-label]::before {
+        content: attr(data-label);
+        display: block;
+        font-family: var(--font-mono);
+        font-size: 12px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--muted);
+        margin-bottom: 4px;
+      }
+
+      .table-wrap td.col-accent[data-label]::before {
+        color: var(--accent);
+      }
+
+      details.faq-item summary {
+        padding: 16px 24px 16px 18px;
+      }
+
+      details.faq-item .faq-answer {
+        margin: 0 18px 18px;
+      }
+
       .step-row {
         grid-template-columns: 1fr;
         gap: 12px;
@@ -1723,7 +1795,7 @@
             "name": "Вы даёте гарантию попадания на первое место в Яндексе или ChatGPT?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Нет. Алгоритмы поисковиков и нейросетей вероятностны, и честный специалист не может гарантировать фиксированное первое место. Мы фиксируем в договоре определённый объём выполненной работы с гарантией качества внедрения и замер до и после."
+              "text": "Нет. Алгоритмы поисковиков и нейросетей вероятностны, и ни один специалист не может гарантировать фиксированное первое место. Мы фиксируем в договоре определённый объём выполненной работы с гарантией качества внедрения и замер до и после."
             }
           },
           {
@@ -1779,11 +1851,9 @@
         </span>
       </a>
       <nav class="nav" aria-label="Навигация по странице">
-        <a href="#compare">Было / Стало</a>
         <a href="#process">Как работаем</a>
         <a href="#pricing">Цены</a>
         <a href="#reviews">Отзывы</a>
-        <a href="#faq">Вопросы</a>
         <a href="#scan" class="nav-tg">Экспресс-скан →</a>
       </nav>
     </div>
@@ -1935,18 +2005,18 @@
           <tbody>
             <tr>
               <td><strong>За что вы платите</strong></td>
-              <td>Абстрактные «работы по&nbsp;продвижению» каждый месяц</td>
-              <td class="col-accent"><strong>Фиксированный объём:</strong> число страниц, валидная разметка, карточки, таблица замеров</td>
+              <td data-label="Обычный подрядчик">Абстрактные «работы по&nbsp;продвижению» каждый месяц</td>
+              <td class="col-accent" data-label="Антисбой (SEO + GEO)"><strong>Фиксированный объём:</strong> число страниц, валидная разметка, карточки, таблица замеров</td>
             </tr>
             <tr>
               <td><strong>Обещания</strong></td>
-              <td>«Гарантируем топ-1 за&nbsp;месяц»</td>
-              <td class="col-accent"><strong>Определённый объём выполненной работы</strong> с&nbsp;гарантией качества внедрения и&nbsp;замер «до / после»</td>
+              <td data-label="Обычный подрядчик">«Гарантируем топ-1 за&nbsp;месяц»</td>
+              <td class="col-accent" data-label="Антисбой (SEO + GEO)"><strong>Определённый объём выполненной работы</strong> с&nbsp;гарантией качества внедрения и&nbsp;замер «до / после»</td>
             </tr>
             <tr>
               <td><strong>Скорость сайта</strong></td>
-              <td>Оставляют тяжёлый шаблон как есть</td>
-              <td class="col-accent"><strong>Убираем тормоза</strong> или собираем быстрый сайт с&nbsp;нуля без лишних скриптов</td>
+              <td data-label="Обычный подрядчик">Оставляют тяжёлый шаблон как есть</td>
+              <td class="col-accent" data-label="Антисбой (SEO + GEO)"><strong>Убираем тормоза</strong> или собираем быстрый сайт с&nbsp;нуля без лишних скриптов</td>
             </tr>
           </tbody>
         </table>
@@ -2242,7 +2312,7 @@
       <div class="author-grid" data-reveal>
         <div class="author-photo-shell">
           <div class="author-photo">
-            <img src="assets/sergey-rumyantsev-portrait.webp" alt="Сергей Румянцев" width="240" height="288" loading="lazy" decoding="async">
+            <img src="assets/sergey-rumyantsev-portrait.webp" alt="Сергей Румянцев" width="240" height="288" loading="eager" decoding="async">
           </div>
         </div>
         <div>
@@ -2285,7 +2355,7 @@
             <span>Вы даёте гарантию попадания на&nbsp;первое место в&nbsp;Яндексе или ChatGPT?</span>
             <span class="faq-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg></span>
           </summary>
-          <div class="faq-answer">Нет. Алгоритмы поисковиков и&nbsp;нейросетей вероятностны, и&nbsp;честный специалист не&nbsp;может гарантировать фиксированное первое место. Мы фиксируем в&nbsp;договоре определённый объём выполненной работы с&nbsp;гарантией качества внедрения и&nbsp;замер «до / после».</div>
+          <div class="faq-answer">Нет. Алгоритмы поисковиков и&nbsp;нейросетей вероятностны, и&nbsp;ни один специалист не&nbsp;может гарантировать фиксированное первое место. Мы фиксируем в&nbsp;договоре определённый объём выполненной работы с&nbsp;гарантией качества внедрения и&nbsp;замер «до / после».</div>
         </details>
 
         <details class="faq-item">
@@ -2331,7 +2401,7 @@
           <span class="eyebrow eyebrow-dark">Первый шаг без риска</span>
           <h2 id="scan-title">Начните с&nbsp;бесплатного экспресс-скана</h2>
           <p class="section-lead" style="margin-bottom: 24px;">Пришлите адрес сайта и&nbsp;главную услугу. Я проверю 2-3 запроса в&nbsp;Алисе Нейро и&nbsp;ChatGPT, посмотрю технические ошибки и&nbsp;пришлю скриншот с&nbsp;коротким выводом в&nbsp;Telegram.</p>
-          <ul class="clean-list" style="color: var(--text-on-dark); font-size: 15px;">
+          <ul class="clean-list" style="color: var(--text-on-dark); font-size: 16px;">
             <li>Никаких навязчивых созвонов и&nbsp;продаж по&nbsp;скрипту.</li>
             <li>Сразу скажу, проще починить текущий сайт или собрать новый быстрый.</li>
             <li>Если актуальна акция «Пилот за&nbsp;кейс» (3 места), выберите её в&nbsp;бланке справа.</li>
@@ -2345,14 +2415,14 @@
               <span class="sheet-code" id="sheet-code">#AS-SCAN</span>
             </div>
 
-            <form id="scan-form">
+            <div id="scan-builder">
               <div class="form-group">
                 <label for="site-url">Адрес вашего сайта (или напишите «сайта пока нет»)</label>
-                <input type="text" id="site-url" name="site" placeholder="например, clinic-example.ru" autocapitalize="none" autocorrect="off" required>
+                <input type="text" id="site-url" name="site" placeholder="например, clinic-example.ru" autocapitalize="none" autocorrect="off">
               </div>
               <div class="form-group">
                 <label for="niche">Главная услуга и&nbsp;город</label>
-                <input type="text" id="niche" name="niche" placeholder="например, имплантация зубов, Москва" required>
+                <input type="text" id="niche" name="niche" placeholder="например, имплантация зубов, Москва">
               </div>
               <div class="form-group">
                 <label for="service-choice">Что сейчас актуально</label>
@@ -2384,18 +2454,18 @@
               </div>
 
               <div class="form-actions">
-                <button type="submit" class="btn">
+                <a id="tg-send-link" href="https://t.me/Svroum" target="_blank" rel="noopener" class="btn">
                   <span>Отправить запрос в&nbsp;Telegram</span>
                   <span class="btn-icon-circle" aria-hidden="true">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                   </span>
-                </button>
+                </a>
                 <button type="button" id="copy-btn" class="btn btn-plain btn-outline-light">
                   <span class="copy-label" id="copy-label">Скопировать текст</span>
                 </button>
               </div>
               <p id="copy-status" class="status-msg" role="status">Текст заявки скопирован. Можно вставить в&nbsp;чат @Svroum.</p>
-            </form>
+            </div>
           </div>
         </div>
       </div>
@@ -2847,8 +2917,12 @@
         }
       }
 
+      var tgSendLink = document.getElementById('tg-send-link');
+
       function updatePreview() {
-        if (previewBox) previewBox.textContent = buildMessage();
+        var msg = buildMessage();
+        if (previewBox) previewBox.textContent = msg;
+        if (tgSendLink) tgSendLink.href = 'https://t.me/Svroum?text=' + encodeURIComponent(msg);
       }
 
       if (siteInput) siteInput.addEventListener('input', updatePreview);
@@ -2872,16 +2946,6 @@
       });
       updatePreview();
       updateDeliverables(false);
-
-      var form = document.getElementById('scan-form');
-      if (form) {
-        form.addEventListener('submit', function (e) {
-          e.preventDefault();
-          var text = buildMessage();
-          var url = 'https://t.me/Svroum?text=' + encodeURIComponent(text);
-          window.open(url, '_blank', 'noopener');
-        });
-      }
 
       var copyBtn = document.getElementById('copy-btn');
       var copyLabel = document.getElementById('copy-label');
@@ -2934,12 +2998,6 @@
         ym(113901349, 'reachGoal', 'copy_request');
       }
     });
-    var _sf = document.getElementById('scan-form');
-    if (_sf) {
-      _sf.addEventListener('submit', function () {
-        if (typeof ym === 'function') ym(113901349, 'reachGoal', 'telegram_click');
-      });
-    }
   </script>
   <noscript><div><img src="https://mc.yandex.ru/watch/113901349" style="position:absolute;left:-9999px" alt=""></div></noscript>
 </body>
