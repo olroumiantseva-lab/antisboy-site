@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="yandex-verification" content="2708bbfb1cf5a9b8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#0D1E19">
+  <meta name="theme-color" content="#07110E">
   <title>Антисбой: SEO, GEO и быстрые сайты для бизнеса | Сергей Румянцев</title>
   <meta name="description" content="Убираем технические и контентные сбои сайта, чтобы вас находили в Яндексе, Google, Алисе Нейро и ChatGPT. Аудит, доработка или быстрый сайт с нуля с прозрачной ценой.">
   <meta name="robots" content="index, follow">
@@ -14,10 +14,10 @@
   <meta property="og:description" content="Инженерная доработка сайта или сборка нового на чистом коде под Яндекс, Google, Алису Нейро и ChatGPT. Прозрачный объём и фиксированная цена.">
   <meta property="og:url" content="https://antisboy.ru/">
   <meta property="og:locale" content="ru_RU">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230D1E19'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23E87A34' font-family='Arial,sans-serif' font-weight='800' font-size='19'%3E%D0%90%3C/text%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307110E'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23F08A42' font-family='Arial,sans-serif' font-weight='800' font-size='19'%3E%D0%90%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #FAF9F6;
@@ -26,22 +26,24 @@
       --surface: #FFFFFF;
       --paper: #FFFDF8;
       --paper-muted: #F4EFE6;
-      --dark: #0D1E19;
-      --dark-elevated: #142B24;
+      --dark: #07110E;
+      --dark-elevated: #0E1F1A;
+      --dark-glass: rgba(14, 31, 26, 0.72);
       --dark-shell: rgba(255, 255, 255, 0.045);
       --dark-border: rgba(255, 255, 255, 0.11);
-      --dark-border-strong: rgba(255, 255, 255, 0.18);
-      --light-shell: rgba(13, 30, 25, 0.04);
-      --light-border: rgba(13, 30, 25, 0.09);
-      --border: #E4E4E7;
-      --text: #141918;
-      --muted: #4E5855;
-      --text-on-dark: #F3F6F4;
-      --muted-on-dark: #AFC2BB;
+      --dark-border-strong: rgba(255, 255, 255, 0.20);
+      --light-shell: rgba(7, 17, 14, 0.04);
+      --light-border: rgba(7, 17, 14, 0.09);
+      --text: #121716;
+      --muted: #4D5754;
+      --text-on-dark: #F4F7F5;
+      --muted-on-dark: #A5B8B0;
       --accent: #C2590A;
-      --accent-bright: #D96218;
-      --accent-hover: #B54D0E;
-      --accent-soft: #F09A5E;
+      --accent-bright: #E2691C;
+      --accent-hover: #C45611;
+      --accent-soft: #F59E56;
+      --accent-glow: rgba(226, 105, 28, 0.42);
+      --mint-glow: #4ADE80;
       --ok: #15803D;
       --ok-bg: #F0FAF4;
       --ok-border: #CBEBD6;
@@ -52,9 +54,9 @@
       --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
       --ease-fluid: cubic-bezier(0.22, 1, 0.36, 1);
-      --shadow-soft: 0 18px 42px rgba(13, 30, 25, 0.07), 0 2px 8px rgba(13, 30, 25, 0.04);
-      --shadow-dark: 0 28px 64px rgba(0, 0, 0, 0.42), 0 4px 14px rgba(0, 0, 0, 0.24);
-      --mesh-dark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%2386EFAC' stroke-opacity='0.065' stroke-width='1'%3E%3Cpath d='M0 55 H65 L95 85 H165 L195 55 H220'/%3E%3Cpath d='M0 165 H45 L75 135 H145 L175 165 H220'/%3E%3Cpath d='M95 0 V85 L125 115 V220'/%3E%3Cpath d='M165 85 L195 115 V220'/%3E%3C/g%3E%3Cg fill='%23F09A5E' fill-opacity='0.18'%3E%3Ccircle cx='65' cy='55' r='2'/%3E%3Ccircle cx='95' cy='85' r='2.4'/%3E%3Ccircle cx='165' cy='85' r='2'/%3E%3Ccircle cx='145' cy='135' r='2.4'/%3E%3C/g%3E%3C/svg%3E");
+      --shadow-soft: 0 18px 42px rgba(7, 17, 14, 0.07), 0 2px 8px rgba(7, 17, 14, 0.04);
+      --shadow-dark: 0 32px 72px rgba(0, 0, 0, 0.48), 0 4px 16px rgba(0, 0, 0, 0.26);
+      --mesh-studio: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%23FFFFFF' stroke-opacity='0.04' stroke-width='1'%3E%3Cpath d='M0 45 L45 0 L135 0 L180 45 L180 135 L135 180 L45 180 L0 135 Z'/%3E%3Cpath d='M45 90 L90 45 L135 90 L90 135 Z'/%3E%3C/g%3E%3Cg fill='%23F59E56' fill-opacity='0.14'%3E%3Ccircle cx='45' cy='90' r='1.5'/%3E%3Ccircle cx='135' cy='90' r='1.5'/%3E%3Ccircle cx='90' cy='45' r='1.5'/%3E%3C/g%3E%3C/svg%3E");
     }
 
     *, *::before, *::after {
@@ -63,7 +65,7 @@
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 96px;
+      scroll-padding-top: 88px;
       background-color: var(--bg);
       color: var(--text);
       font-family: var(--font-body);
@@ -102,11 +104,11 @@
       left: 0;
       width: 100%;
       height: 2px;
-      z-index: 60;
+      z-index: 70;
       pointer-events: none;
       transform-origin: left center;
       transform: scaleX(0);
-      background: linear-gradient(90deg, var(--accent-bright) 0%, #4ADE80 100%);
+      background: linear-gradient(90deg, var(--accent-soft) 0%, var(--mint-glow) 100%);
     }
 
     img {
@@ -127,7 +129,7 @@
     }
 
     .container {
-      max-width: 1140px;
+      max-width: 1160px;
       margin: 0 auto;
       padding: 0 28px;
     }
@@ -138,56 +140,50 @@
       padding: 0 28px;
     }
 
-    /* Floating Island Header */
-    .header-wrap {
+    /* Studio Dark Top Bar (Sergeev Studio aesthetic) */
+    .studio-header {
       position: fixed;
-      top: 14px;
+      top: 0;
       left: 0;
       right: 0;
-      z-index: 50;
-      padding: 0 20px;
-      pointer-events: none;
+      z-index: 55;
+      background-color: rgba(7, 17, 14, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
 
-    .island-nav {
-      pointer-events: auto;
-      max-width: 1100px;
-      margin: 0 auto;
+    .studio-topbar {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 18px;
-      padding: 8px 10px 8px 16px;
-      border-radius: 999px;
-      background-color: rgba(250, 249, 246, 0.92);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border: 1px solid rgba(13, 30, 25, 0.10);
-      box-shadow: 0 12px 32px rgba(13, 30, 25, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+      gap: 20px;
+      min-height: 70px;
     }
 
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 11px;
       text-decoration: none;
-      color: var(--text);
+      color: #FFFFFF;
       flex-shrink: 0;
     }
 
     .brand-mark {
       width: 34px;
       height: 34px;
-      border-radius: 999px;
-      background-color: var(--dark);
+      border-radius: 10px;
+      background: linear-gradient(135deg, #16332A 0%, #0A1914 100%);
+      border: 1px solid rgba(245, 158, 86, 0.40);
       color: var(--accent-soft);
       font-family: var(--font-display);
-      font-weight: 800;
+      font-weight: 900;
       font-size: 16px;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      box-shadow: 0 0 18px rgba(245, 158, 86, 0.16);
     }
 
     .brand-text strong {
@@ -195,49 +191,50 @@
       font-family: var(--font-display);
       font-size: 15px;
       font-weight: 800;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.06em;
       line-height: 1.1;
-      color: var(--text);
+      color: #FFFFFF;
     }
 
     .brand-text span {
       display: block;
       font-size: 11px;
-      font-weight: 600;
-      color: var(--muted);
-      margin-top: 1px;
+      font-weight: 500;
+      color: var(--muted-on-dark);
+      margin-top: 2px;
     }
 
     .nav {
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 24px;
     }
 
     .nav a {
       font-size: 14px;
       font-weight: 600;
-      color: var(--muted);
+      color: rgba(244, 247, 245, 0.78);
       text-decoration: none;
       transition: color 0.18s var(--ease-fluid);
     }
 
-    .nav .nav-cta {
+    .nav .nav-tg {
       display: inline-flex;
       align-items: center;
-      justify-content: center;
+      gap: 8px;
       min-height: 48px;
-      padding: 0 20px;
+      padding: 0 18px;
       border-radius: 999px;
-      background-color: var(--accent-bright);
+      background-color: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(245, 158, 86, 0.35);
       color: #FFFFFF;
       font-weight: 700;
       touch-action: manipulation;
       user-select: none;
-      transition: background-color 0.18s var(--ease-fluid), transform 0.14s var(--ease-fluid);
+      transition: background-color 0.18s var(--ease-fluid), border-color 0.18s var(--ease-fluid), transform 0.14s var(--ease-fluid);
     }
 
-    .nav .nav-cta:active {
+    .nav .nav-tg:active {
       transform: scale(0.98);
     }
 
@@ -246,19 +243,24 @@
       font-family: var(--font-display);
       font-weight: 800;
       margin-top: 0;
-      letter-spacing: -0.025em;
+      letter-spacing: -0.028em;
     }
 
     h1 {
-      font-size: clamp(32px, 3.4vw, 46px);
-      line-height: 1.09;
-      margin-bottom: 20px;
+      font-size: clamp(32px, 3.65vw, 50px);
+      line-height: 1.06;
+      margin-bottom: 22px;
       color: #FFFFFF;
+      text-transform: uppercase;
+    }
+
+    .h1-accent {
+      color: var(--accent-soft);
     }
 
     h2 {
-      font-size: clamp(26px, 2.7vw, 38px);
-      line-height: 1.14;
+      font-size: clamp(28px, 3vw, 42px);
+      line-height: 1.12;
       margin-bottom: 16px;
       color: var(--text);
     }
@@ -297,15 +299,15 @@
 
     .eyebrow-dark {
       color: var(--accent-soft);
-      background-color: rgba(217, 98, 24, 0.14);
-      border: 1px solid rgba(240, 154, 94, 0.28);
+      background-color: rgba(226, 105, 28, 0.14);
+      border: 1px solid rgba(245, 158, 86, 0.28);
       padding: 6px 13px;
       border-radius: 999px;
     }
 
     .section-head {
-      max-width: 700px;
-      margin-bottom: 36px;
+      max-width: 720px;
+      margin-bottom: 38px;
     }
 
     .section-lead {
@@ -315,37 +317,51 @@
       margin-bottom: 0;
     }
 
-    /* Buttons (Button-in-Button + Tactile Press) */
+    /* Buttons (Studio Glow Pill + Button-in-Button) */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 12px;
-      min-height: 52px;
-      padding: 8px 10px 8px 22px;
+      gap: 14px;
+      min-height: 56px;
+      padding: 8px 10px 8px 26px;
       border-radius: 999px;
       background-color: var(--accent-bright);
       color: #FFFFFF;
       text-decoration: none;
       font-family: var(--font-body);
-      font-size: 15px;
+      font-size: 15.5px;
       font-weight: 700;
       line-height: 1.2;
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      box-shadow: 0 10px 26px rgba(217, 98, 24, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 12px 34px var(--accent-glow), inset 0 1px 0 rgba(255, 255, 255, 0.28);
       cursor: pointer;
       touch-action: manipulation;
       user-select: none;
-      transition: background-color 0.2s var(--ease-fluid), transform 0.14s var(--ease-fluid), box-shadow 0.2s var(--ease-fluid);
+      transition: background-color 0.2s var(--ease-fluid), transform 0.14s var(--ease-fluid), box-shadow 0.22s var(--ease-fluid);
+    }
+
+    .btn-hero-glow {
+      background: linear-gradient(135deg, #F08A42 0%, #DF6519 100%);
+      color: #091310;
+      font-weight: 800;
+      box-shadow: 0 0 42px rgba(240, 138, 66, 0.44), 0 14px 30px rgba(0, 0, 0, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      border-color: rgba(255, 224, 198, 0.45);
+    }
+
+    .btn-hero-glow .btn-icon-circle {
+      background-color: #091310;
+      color: #F59E56;
     }
 
     .btn-plain {
+      min-height: 52px;
       padding: 12px 24px;
     }
 
     .btn-icon-circle {
-      width: 34px;
-      height: 34px;
+      width: 38px;
+      height: 38px;
       border-radius: 999px;
       background-color: rgba(255, 255, 255, 0.18);
       display: inline-flex;
@@ -356,7 +372,7 @@
     }
 
     .btn:active {
-      transform: scale(0.98);
+      transform: scale(0.985);
     }
 
     .btn:focus-visible,
@@ -379,8 +395,8 @@
     .btn-outline-light {
       background-color: var(--surface);
       color: var(--text);
-      border: 1px solid rgba(13, 30, 25, 0.16);
-      box-shadow: 0 2px 6px rgba(13, 30, 25, 0.05);
+      border: 1px solid rgba(7, 17, 14, 0.16);
+      box-shadow: 0 2px 6px rgba(7, 17, 14, 0.05);
     }
 
     /* Double-Bezel Architecture */
@@ -390,6 +406,7 @@
       background-color: var(--dark-shell);
       border: 1px solid var(--dark-border);
       box-shadow: var(--shadow-dark);
+      transition: border-color 0.25s var(--ease-fluid);
     }
 
     .bezel-dark-core {
@@ -406,27 +423,32 @@
       background-color: var(--light-shell);
       border: 1px solid var(--light-border);
       box-shadow: var(--shadow-soft);
+      transition: border-color 0.25s var(--ease-fluid);
     }
 
     .bezel-light-core {
       background-color: var(--surface);
-      border: 1px solid rgba(13, 30, 25, 0.07);
+      border: 1px solid rgba(7, 17, 14, 0.07);
       border-radius: 16px;
       box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
       height: 100%;
     }
 
-    /* HERO */
+    /* STUDIO HERO (Sergeev Studio Reference - Variant A) */
     .hero-wrap {
       background-color: var(--dark);
       background-image:
-        radial-gradient(circle at 76% 32%, rgba(217, 98, 24, 0.18), transparent 46%),
-        radial-gradient(circle at 14% 84%, rgba(74, 222, 128, 0.09), transparent 44%),
-        var(--mesh-dark);
-      background-size: auto, auto, 220px 220px;
+        radial-gradient(circle at 74% 38%, rgba(240, 138, 66, 0.16), transparent 44%),
+        radial-gradient(circle at 18% 72%, rgba(74, 222, 128, 0.08), transparent 42%),
+        var(--mesh-studio);
+      background-size: auto, auto, 180px 180px;
       color: var(--text-on-dark);
-      padding: 118px 0 76px;
-      border-bottom: 3px solid var(--accent-bright);
+      padding: 112px 0 48px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
     }
 
     .hero-grid {
@@ -436,56 +458,77 @@
       align-items: center;
     }
 
-    .hero-lead {
-      font-size: 17px;
+    .hero-kicker {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
       color: var(--muted-on-dark);
-      margin-bottom: 28px;
-      max-width: 540px;
-      line-height: 1.62;
+      margin-bottom: 18px;
+      letter-spacing: 0.02em;
     }
 
-    .hero-actions {
+    .hero-kicker span {
+      color: var(--accent-soft);
+    }
+
+    .hero-price-row {
       display: flex;
+      align-items: baseline;
       flex-wrap: wrap;
-      align-items: center;
-      gap: 12px;
+      gap: 16px;
       margin-bottom: 26px;
     }
 
-    .hero-proof {
+    .hero-price-main {
+      font-family: var(--font-display);
+      font-variant-numeric: tabular-nums;
+      font-size: clamp(28px, 3vw, 40px);
+      font-weight: 900;
+      color: var(--accent-soft);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-price-note {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 600;
+      color: #DCFCE7;
+      background-color: rgba(20, 83, 45, 0.55);
+      border: 1px solid rgba(74, 222, 128, 0.30);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .hero-cta-row {
       display: flex;
+      align-items: center;
       flex-wrap: wrap;
       gap: 18px;
-      font-size: 14px;
+    }
+
+    .hero-cta-note {
+      max-width: 240px;
+      font-size: 13.5px;
+      line-height: 1.42;
       color: var(--muted-on-dark);
-      padding-top: 20px;
-      border-top: 1px solid var(--dark-border);
+      margin: 0;
     }
 
-    .hero-proof span {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
+    /* Floating Glass Radar Panel (Variant A - Free of Heavy Box) */
+    .radar-float {
+      position: relative;
+      border-radius: 22px;
+      background: linear-gradient(165deg, rgba(16, 36, 30, 0.78) 0%, rgba(7, 17, 14, 0.88) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 32px 76px rgba(0, 0, 0, 0.54), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+      overflow: hidden;
     }
 
-    .dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background-color: #4ADE80;
-      display: inline-block;
-      flex-shrink: 0;
-    }
-
-    .dot-err {
-      background-color: #F87171;
-    }
-
-    /* Hero Simulator inside Double-Bezel */
-    .hero-hud-bar {
-      padding: 12px 16px;
-      background-color: #0B1915;
-      border-bottom: 1px solid var(--dark-border);
+    .radar-hud {
+      padding: 13px 18px;
+      background-color: rgba(5, 13, 11, 0.65);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
       display: flex;
       align-items: center;
       gap: 9px;
@@ -495,10 +538,23 @@
       line-height: 1.35;
     }
 
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--mint-glow);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .dot-err {
+      background-color: #F87171;
+    }
+
     .hero-img-wrap {
       position: relative;
       aspect-ratio: 4 / 3;
-      background-color: #091511;
+      background-color: transparent;
       overflow: hidden;
     }
 
@@ -509,9 +565,9 @@
     }
 
     .hero-sim-bar {
-      padding: 16px 18px 18px;
-      background-color: var(--dark-elevated);
-      border-top: 1px solid var(--dark-border);
+      padding: 14px 18px 18px;
+      background-color: rgba(7, 17, 14, 0.72);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
     }
 
     .sim-header {
@@ -519,7 +575,7 @@
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       flex-wrap: wrap;
     }
 
@@ -534,8 +590,8 @@
 
     .sim-toggle {
       display: inline-flex;
-      background-color: #0A1713;
-      border: 1px solid var(--dark-border);
+      background-color: #060F0C;
+      border: 1px solid rgba(255, 255, 255, 0.10);
       border-radius: 12px;
       padding: 3px;
       gap: 4px;
@@ -578,8 +634,8 @@
     }
 
     .sim-metric {
-      background-color: #0B1915;
-      border: 1px solid var(--dark-border);
+      background-color: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 10px;
       padding: 11px 12px;
     }
@@ -588,7 +644,7 @@
       font-family: var(--font-mono);
       font-variant-numeric: tabular-nums;
       font-size: 16px;
-      font-weight: 600;
+      font-weight: 700;
       line-height: 1.25;
       margin-bottom: 3px;
     }
@@ -615,9 +671,48 @@
       display: block;
     }
 
+    /* Bottom 3 Pillars Row inside Hero (Sergeev Studio 01 / 02 / 03) */
+    .hero-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      margin-top: 48px;
+      padding-top: 28px;
+      border-top: 1px solid rgba(255, 255, 255, 0.10);
+    }
+
+    .hero-pillar {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .pillar-num {
+      font-family: var(--font-mono);
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--accent-soft);
+      opacity: 0.92;
+      flex-shrink: 0;
+      padding-top: 2px;
+    }
+
+    .pillar-text {
+      font-size: 14px;
+      line-height: 1.48;
+      color: var(--muted-on-dark);
+      margin: 0;
+    }
+
+    .pillar-text strong {
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
     /* Sections */
     .sec {
-      padding: 88px 0;
+      padding: 92px 0;
     }
 
     .sec-mint {
@@ -628,8 +723,8 @@
 
     .sec-dark {
       background-color: var(--dark);
-      background-image: var(--mesh-dark);
-      background-size: 220px 220px;
+      background-image: var(--mesh-studio);
+      background-size: 180px 180px;
       color: var(--text-on-dark);
     }
 
@@ -657,7 +752,7 @@
 
     .card {
       background-color: var(--surface);
-      border: 1px solid rgba(13, 30, 25, 0.09);
+      border: 1px solid rgba(7, 17, 14, 0.09);
       border-radius: 16px;
       padding: 28px;
       font-size: 16px;
@@ -665,6 +760,7 @@
       display: flex;
       flex-direction: column;
       box-shadow: var(--shadow-soft);
+      transition: border-color 0.22s var(--ease-fluid), transform 0.22s var(--ease-fluid);
     }
 
     .card p:last-child,
@@ -718,7 +814,7 @@
     .table-wrap {
       margin-top: 28px;
       background-color: var(--surface);
-      border: 1px solid rgba(13, 30, 25, 0.10);
+      border: 1px solid rgba(7, 17, 14, 0.10);
       border-radius: 16px;
       overflow-x: auto;
       box-shadow: var(--shadow-soft);
@@ -733,7 +829,7 @@
 
     th, td {
       padding: 18px 22px;
-      border-bottom: 1px solid rgba(13, 30, 25, 0.08);
+      border-bottom: 1px solid rgba(7, 17, 14, 0.08);
       vertical-align: top;
     }
 
@@ -770,7 +866,7 @@
 
     .process-sticky {
       position: sticky;
-      top: 108px;
+      top: 104px;
     }
 
     .process-sticky .section-head {
@@ -789,10 +885,11 @@
       gap: 18px;
       align-items: start;
       background-color: var(--surface);
-      border: 1px solid rgba(13, 30, 25, 0.09);
+      border: 1px solid rgba(7, 17, 14, 0.09);
       border-radius: 16px;
       padding: 22px 24px;
-      box-shadow: 0 8px 22px rgba(13, 30, 25, 0.05);
+      box-shadow: 0 8px 22px rgba(7, 17, 14, 0.05);
+      transition: border-color 0.22s var(--ease-fluid);
     }
 
     .step-num {
@@ -803,7 +900,7 @@
       color: var(--accent-soft);
       font-family: var(--font-mono);
       font-size: 16px;
-      font-weight: 600;
+      font-weight: 700;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -826,10 +923,10 @@
       grid-template-columns: 1.24fr 0.76fr;
       gap: 32px;
       align-items: center;
-      padding: 34px;
+      padding: 36px;
       color: var(--text-on-dark);
       background:
-        radial-gradient(circle at 86% 20%, rgba(217, 98, 24, 0.22), transparent 52%),
+        radial-gradient(circle at 86% 20%, rgba(226, 105, 28, 0.22), transparent 52%),
         var(--dark-elevated);
     }
 
@@ -852,7 +949,7 @@
     .promo-inner h3 {
       color: #FFFFFF;
       font-family: var(--font-display);
-      font-size: 26px;
+      font-size: 28px;
       margin-bottom: 10px;
     }
 
@@ -868,7 +965,7 @@
     }
 
     .promo-side {
-      background-color: rgba(9, 21, 17, 0.72);
+      background-color: rgba(7, 17, 14, 0.76);
       border: 1px solid var(--dark-border);
       border-radius: 14px;
       padding: 24px;
@@ -880,8 +977,8 @@
     .promo-price {
       font-family: var(--font-mono);
       font-variant-numeric: tabular-nums;
-      font-size: 32px;
-      font-weight: 600;
+      font-size: 34px;
+      font-weight: 700;
       color: #FFFFFF;
       line-height: 1.1;
     }
@@ -895,7 +992,7 @@
     .pricing-switch-lead {
       font-size: 17px;
       color: var(--muted);
-      margin: 34px 0 18px;
+      margin: 36px 0 18px;
     }
 
     .tabs {
@@ -905,7 +1002,7 @@
       background-color: #EFECE5;
       padding: 6px;
       border-radius: 14px;
-      border: 1px solid rgba(13, 30, 25, 0.08);
+      border: 1px solid rgba(7, 17, 14, 0.08);
       margin-bottom: 26px;
     }
 
@@ -932,7 +1029,7 @@
     .tab-btn[aria-selected="true"] {
       background-color: var(--dark);
       color: #FFFFFF;
-      box-shadow: 0 6px 16px rgba(13, 30, 25, 0.18);
+      box-shadow: 0 6px 16px rgba(7, 17, 14, 0.18);
     }
 
     .tab-panel {
@@ -946,8 +1043,8 @@
     .price-val {
       font-family: var(--font-mono);
       font-variant-numeric: tabular-nums;
-      font-size: 28px;
-      font-weight: 600;
+      font-size: 30px;
+      font-weight: 700;
       color: var(--text);
       margin: 6px 0 6px;
     }
@@ -957,7 +1054,7 @@
       color: var(--muted);
       margin-bottom: 18px;
       padding-bottom: 16px;
-      border-bottom: 1px solid rgba(13, 30, 25, 0.08);
+      border-bottom: 1px solid rgba(7, 17, 14, 0.08);
     }
 
     .card-foot {
@@ -977,8 +1074,8 @@
     }
 
     .bezel-featured {
-      background: linear-gradient(180deg, rgba(217, 98, 24, 0.14) 0%, rgba(13, 30, 25, 0.05) 100%);
-      border-color: rgba(217, 98, 24, 0.34);
+      background: linear-gradient(180deg, rgba(226, 105, 28, 0.15) 0%, rgba(7, 17, 14, 0.05) 100%);
+      border-color: rgba(226, 105, 28, 0.36);
     }
 
     .bezel-featured .bezel-light-core {
@@ -997,7 +1094,7 @@
       letter-spacing: 0.08em;
       color: var(--accent);
       background-color: #FDF2E9;
-      border: 1px solid rgba(217, 98, 24, 0.24);
+      border: 1px solid rgba(226, 105, 28, 0.24);
       padding: 4px 10px;
       border-radius: 999px;
       margin-bottom: 12px;
@@ -1015,12 +1112,12 @@
     }
 
     .bento-featured .bezel-light-core {
-      padding: 34px 36px;
+      padding: 36px 38px;
       background-color: var(--paper);
     }
 
     .bento-featured .review-quote {
-      font-size: 20px;
+      font-size: 21px;
       line-height: 1.5;
       font-weight: 600;
       color: var(--text);
@@ -1089,7 +1186,7 @@
       display: block;
       font-family: var(--font-mono);
       font-variant-numeric: tabular-nums;
-      font-size: 20px;
+      font-size: 22px;
       color: var(--accent-soft);
       margin-bottom: 6px;
     }
@@ -1105,23 +1202,23 @@
       color: var(--accent-soft);
       text-decoration: none;
       font-weight: 700;
-      border-bottom: 1px solid rgba(240, 154, 94, 0.4);
+      border-bottom: 1px solid rgba(245, 158, 86, 0.4);
       padding-bottom: 1px;
     }
 
     /* SECTION 8: FAQ */
     details.faq-item {
       background-color: var(--surface);
-      border: 1px solid rgba(13, 30, 25, 0.09);
+      border: 1px solid rgba(7, 17, 14, 0.09);
       border-radius: 14px;
       padding: 20px 24px;
       margin-bottom: 12px;
-      box-shadow: 0 4px 14px rgba(13, 30, 25, 0.04);
+      box-shadow: 0 4px 14px rgba(7, 17, 14, 0.04);
       transition: border-color 0.2s var(--ease-fluid);
     }
 
     details.faq-item[open] {
-      border-color: rgba(217, 98, 24, 0.35);
+      border-color: rgba(226, 105, 28, 0.35);
     }
 
     details.faq-item:last-child {
@@ -1168,21 +1265,22 @@
     details.faq-item .faq-answer {
       margin-top: 14px;
       padding-top: 14px;
-      border-top: 1px solid rgba(13, 30, 25, 0.08);
+      border-top: 1px solid rgba(7, 17, 14, 0.08);
       font-size: 16px;
       color: var(--muted);
       line-height: 1.62;
     }
 
-    /* SECTION 9: Final CTA + Printed Engineering Sheet */
+    /* SECTION 9: Final CTA + Printed Engineering Sheet (Signature Detail v3) */
     .scan-grid {
       display: grid;
-      grid-template-columns: 0.92fr 1.08fr;
+      grid-template-columns: 0.90fr 1.10fr;
       gap: 44px;
       align-items: start;
     }
 
     .scan-sheet {
+      position: relative;
       background-color: var(--paper);
       color: var(--text);
       border-radius: 16px;
@@ -1197,7 +1295,7 @@
       gap: 12px;
       padding-bottom: 16px;
       margin-bottom: 20px;
-      border-bottom: 1px dashed rgba(13, 30, 25, 0.18);
+      border-bottom: 1px dashed rgba(7, 17, 14, 0.20);
     }
 
     .sheet-head strong {
@@ -1209,10 +1307,85 @@
     .sheet-code {
       font-family: var(--font-mono);
       font-size: 12px;
+      font-weight: 600;
       color: var(--accent);
       background-color: #FDF2E9;
-      padding: 4px 9px;
+      padding: 4px 10px;
       border-radius: 6px;
+    }
+
+    /* Dynamic "Что получите на руки" box (v3 Signature Detail) */
+    .sheet-deliverables {
+      background-color: #F4FAF6;
+      border: 1px solid var(--ok-border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      transition: opacity 0.22s var(--ease-fluid), filter 0.22s var(--ease-fluid);
+    }
+
+    .sheet-deliverables.is-swapping {
+      opacity: 0.35;
+      filter: blur(2px);
+    }
+
+    .deliverables-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+
+    .deliverables-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ok);
+    }
+
+    .deliverables-meta {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .deliverables-text {
+      font-size: 13.5px;
+      line-height: 1.48;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    /* Tear-off perforation line */
+    .sheet-perforation {
+      position: relative;
+      height: 1px;
+      margin: 18px -30px;
+      border-top: 1px dashed rgba(7, 17, 14, 0.22);
+    }
+
+    .sheet-perforation::before,
+    .sheet-perforation::after {
+      content: "";
+      position: absolute;
+      top: -8px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background-color: var(--dark);
+    }
+
+    .sheet-perforation::before {
+      left: -8px;
+    }
+
+    .sheet-perforation::after {
+      right: -8px;
     }
 
     .form-group {
@@ -1236,17 +1409,17 @@
       font-size: 16px;
       color: var(--text);
       background-color: #FFFFFF;
-      border: 1px solid rgba(13, 30, 25, 0.18);
+      border: 1px solid rgba(7, 17, 14, 0.18);
       border-radius: 10px;
       transition: border-color 0.18s var(--ease-fluid);
     }
 
     .tg-preview {
       background-color: var(--paper-muted);
-      border: 1px solid rgba(13, 30, 25, 0.10);
+      border: 1px solid rgba(7, 17, 14, 0.10);
       border-radius: 12px;
       padding: 14px 16px;
-      margin: 18px 0 20px;
+      margin: 14px 0 20px;
     }
 
     .tg-preview-label {
@@ -1274,6 +1447,16 @@
       gap: 10px;
     }
 
+    .copy-label {
+      display: inline-block;
+      transition: opacity 0.2s var(--ease-fluid), filter 0.2s var(--ease-fluid);
+    }
+
+    .copy-label.is-swapping {
+      opacity: 0;
+      filter: blur(3px);
+    }
+
     .status-msg {
       display: none;
       margin-top: 12px;
@@ -1289,7 +1472,7 @@
 
     /* Footer */
     footer {
-      background-color: #081310;
+      background-color: #050C0A;
       color: var(--muted-on-dark);
       padding: 28px 0 calc(28px + env(safe-area-inset-bottom));
       font-size: 14px;
@@ -1312,19 +1495,22 @@
     /* Hover gated strictly for mouse/trackpad devices */
     @media (hover: hover) and (pointer: fine) {
       .nav a:hover {
-        color: var(--accent);
-      }
-      .nav .nav-cta:hover {
-        background-color: var(--accent-hover);
         color: #FFFFFF;
+      }
+      .nav .nav-tg:hover {
+        background-color: rgba(245, 158, 86, 0.16);
+        border-color: var(--accent-soft);
       }
       .btn:hover {
         background-color: var(--accent-hover);
         transform: translateY(-1px);
       }
+      .btn-hero-glow:hover {
+        background: linear-gradient(135deg, #F69A54 0%, #E87024 100%);
+        box-shadow: 0 0 54px rgba(240, 138, 66, 0.56), 0 16px 34px rgba(0, 0, 0, 0.40), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+      }
       .btn:hover .btn-icon-circle {
         transform: translateX(3px);
-        background-color: rgba(255, 255, 255, 0.26);
       }
       .btn-outline-dark:hover {
         background-color: rgba(255, 255, 255, 0.11);
@@ -1333,6 +1519,16 @@
       .btn-outline-light:hover {
         background-color: var(--bg-mint);
         color: var(--text);
+      }
+      .bezel-dark:hover {
+        border-color: rgba(245, 158, 86, 0.32);
+      }
+      .bezel-light:hover {
+        border-color: rgba(226, 105, 28, 0.28);
+      }
+      .card:hover,
+      .step-row:hover {
+        border-color: rgba(226, 105, 28, 0.28);
       }
       .link-light:hover {
         border-bottom-color: var(--accent-soft);
@@ -1345,11 +1541,16 @@
     /* Responsive */
     @media (max-width: 980px) {
       .hero-grid,
+      .hero-pillars,
       .process-split,
       .promo-inner,
       .author-grid,
       .scan-grid {
         grid-template-columns: 1fr;
+      }
+
+      .hero-wrap {
+        min-height: auto;
       }
 
       .process-sticky {
@@ -1371,35 +1572,32 @@
         padding: 0 18px;
       }
 
-      .header-wrap {
-        top: 10px;
-        padding: 0 12px;
-      }
-
-      .island-nav {
-        padding: 6px 8px 6px 12px;
-      }
-
       .brand-text span {
         display: none;
       }
 
-      .nav a:not(.nav-cta) {
+      .nav a:not(.nav-tg) {
         display: none;
       }
 
-      .nav .nav-cta {
+      .nav .nav-tg {
         min-height: 48px;
-        padding: 0 16px;
+        padding: 0 14px;
         font-size: 13px;
       }
 
       .hero-wrap {
-        padding: 96px 0 56px;
+        padding: 96px 0 48px;
+      }
+
+      .hero-pillars {
+        margin-top: 34px;
+        padding-top: 22px;
+        gap: 18px;
       }
 
       .sec {
-        padding: 60px 0;
+        padding: 62px 0;
       }
 
       .grid-2,
@@ -1415,16 +1613,24 @@
         padding: 22px;
       }
 
+      .sheet-perforation {
+        margin: 16px -22px;
+      }
+
       .step-row {
         grid-template-columns: 1fr;
         gap: 12px;
       }
 
-      .hero-actions .btn,
+      .hero-cta-row .btn,
       .form-actions .btn,
       .tabs,
       .tab-btn {
         width: 100%;
+      }
+
+      .hero-cta-note {
+        max-width: none;
       }
     }
 
@@ -1435,7 +1641,9 @@
       [data-reveal],
       .btn,
       .btn-icon-circle,
-      .faq-plus {
+      .faq-plus,
+      .sheet-deliverables,
+      .copy-label {
         transition: none !important;
       }
       .js-ready [data-reveal]:not(.is-visible) {
@@ -1560,9 +1768,9 @@
 <body>
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-  <!-- FLOATING ISLAND HEADER -->
-  <div class="header-wrap">
-    <header class="island-nav">
+  <!-- STUDIO DARK TOP BAR -->
+  <header class="studio-header">
+    <div class="container studio-topbar">
       <a href="#top" class="brand">
         <span class="brand-mark">А</span>
         <span class="brand-text">
@@ -1576,88 +1784,103 @@
         <a href="#pricing">Цены</a>
         <a href="#reviews">Отзывы</a>
         <a href="#faq">Вопросы</a>
-        <a href="#scan" class="nav-cta">Экспресс-скан</a>
+        <a href="#scan" class="nav-tg">Экспресс-скан →</a>
       </nav>
-    </header>
-  </div>
+    </div>
+  </header>
 
-  <!-- HERO -->
+  <!-- STUDIO HERO (Variant A) -->
   <section class="hero-wrap" id="top">
     <div class="container">
       <div class="hero-grid">
         <div>
-          <span class="eyebrow eyebrow-dark">Для бизнеса в&nbsp;РФ с&nbsp;чеком от&nbsp;50&nbsp;000&nbsp;₽</span>
-          <h1>Клиенты спрашивают Алису, ChatGPT и&nbsp;Яндекс. Кого советуют вместо вас?</h1>
-          <p class="hero-lead">Находим и&nbsp;убираем технические и&nbsp;текстовые сбои, из-за которых сайт теряет заявки из&nbsp;поиска и&nbsp;нейросетей. Либо собираем новый быстрый сайт с&nbsp;нуля сразу под&nbsp;SEO и&nbsp;GEO.</p>
-          <div class="hero-actions">
-            <a href="#scan" class="btn">
-              <span>Бесплатный экспресс-скан</span>
+          <div class="hero-kicker">SEO + GEO + быстрые сайты · <span>для бизнеса в&nbsp;РФ с&nbsp;чеком от&nbsp;50&nbsp;000&nbsp;₽</span></div>
+          <h1>Сайт, который советуют <span class="h1-accent">Алиса, ChatGPT и&nbsp;Яндекс</span></h1>
+
+          <div class="hero-price-row">
+            <span class="hero-price-main">от 25&nbsp;000&nbsp;₽</span>
+            <span class="hero-price-note">экспресс-скан 0&nbsp;₽</span>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#scan" class="btn btn-hero-glow">
+              <span>Получить экспресс-скан</span>
               <span class="btn-icon-circle" aria-hidden="true">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
               </span>
             </a>
-            <a href="#pricing" class="btn btn-plain btn-outline-dark">Посмотреть цены</a>
-          </div>
-          <div class="hero-proof">
-            <span><i class="dot"></i> Проверка 2-3 запросов за&nbsp;15 минут</span>
-            <span><i class="dot"></i> Скриншот выдачи в&nbsp;Telegram без&nbsp;созвона</span>
+            <p class="hero-cta-note">Проверим 2-3 запроса за&nbsp;15 минут и&nbsp;пришлём скриншот выдачи в&nbsp;Telegram без&nbsp;созвона</p>
           </div>
         </div>
 
-        <!-- Hero Visual Showcase in Double-Bezel -->
-        <div class="bezel-dark">
-          <div class="bezel-dark-core">
-            <div class="hero-hud-bar" id="neuro-hud">
-              <i class="dot dot-err" id="neuro-hud-dot"></i>
-              <span id="neuro-hud-text">До Антисбоя: часть запросов доходит, а&nbsp;ИИ-сигналы отскакивают</span>
+        <!-- Floating Glass Radar Panel (Variant A) -->
+        <div class="radar-float">
+          <div class="radar-hud" id="neuro-hud">
+            <i class="dot dot-err" id="neuro-hud-dot"></i>
+            <span id="neuro-hud-text">До Антисбоя: часть запросов доходит, а&nbsp;ИИ-сигналы отскакивают</span>
+          </div>
+          <div class="hero-img-wrap" id="neuro-stage">
+            <canvas id="neuro-canvas" aria-label="Интерактивная нейросетевая схема До и После Антисбоя"></canvas>
+          </div>
+          <div class="hero-sim-bar">
+            <div class="sim-header">
+              <span class="sim-title">Как ИИ и&nbsp;поиск видят сайт</span>
+              <div class="sim-toggle" role="tablist">
+                <button type="button" class="sim-btn active" data-mode="before">До Антисбоя</button>
+                <button type="button" class="sim-btn" data-mode="after">После</button>
+              </div>
             </div>
-            <div class="hero-img-wrap" id="neuro-stage">
-              <canvas id="neuro-canvas" aria-label="Интерактивная нейросетевая схема До и После Антисбоя"></canvas>
-            </div>
-            <div class="hero-sim-bar">
-              <div class="sim-header">
-                <span class="sim-title">Как ИИ и&nbsp;поиск видят сайт</span>
-                <div class="sim-toggle" role="tablist">
-                  <button type="button" class="sim-btn active" data-mode="before">До Антисбоя</button>
-                  <button type="button" class="sim-btn" data-mode="after">После</button>
+
+            <div class="sim-state active" id="sim-before">
+              <div class="sim-metrics">
+                <div class="sim-metric">
+                  <div class="sim-metric-val sim-highlight-bad">5.4 сек</div>
+                  <div class="sim-metric-lbl">загрузка на&nbsp;телефоне</div>
+                </div>
+                <div class="sim-metric">
+                  <div class="sim-metric-val sim-highlight-bad">0 из 5</div>
+                  <div class="sim-metric-lbl">упоминаний в&nbsp;ИИ</div>
+                </div>
+                <div class="sim-metric">
+                  <div class="sim-metric-val sim-highlight-bad">Нет</div>
+                  <div class="sim-metric-lbl">схемы JSON-LD</div>
                 </div>
               </div>
+            </div>
 
-              <div class="sim-state active" id="sim-before">
-                <div class="sim-metrics">
-                  <div class="sim-metric">
-                    <div class="sim-metric-val sim-highlight-bad">5.4 сек</div>
-                    <div class="sim-metric-lbl">загрузка на&nbsp;телефоне</div>
-                  </div>
-                  <div class="sim-metric">
-                    <div class="sim-metric-val sim-highlight-bad">0 из 5</div>
-                    <div class="sim-metric-lbl">упоминаний в&nbsp;ИИ</div>
-                  </div>
-                  <div class="sim-metric">
-                    <div class="sim-metric-val sim-highlight-bad">Нет</div>
-                    <div class="sim-metric-lbl">схемы JSON-LD</div>
-                  </div>
+            <div class="sim-state" id="sim-after">
+              <div class="sim-metrics">
+                <div class="sim-metric">
+                  <div class="sim-metric-val sim-highlight-good">0.6 сек</div>
+                  <div class="sim-metric-lbl">зелёная зона PageSpeed</div>
                 </div>
-              </div>
-
-              <div class="sim-state" id="sim-after">
-                <div class="sim-metrics">
-                  <div class="sim-metric">
-                    <div class="sim-metric-val sim-highlight-good">0.6 сек</div>
-                    <div class="sim-metric-lbl">зелёная зона PageSpeed</div>
-                  </div>
-                  <div class="sim-metric">
-                    <div class="sim-metric-val sim-highlight-good">В ответе</div>
-                    <div class="sim-metric-lbl">Алиса и&nbsp;ChatGPT</div>
-                  </div>
-                  <div class="sim-metric">
-                    <div class="sim-metric-val sim-highlight-good">Валидна</div>
-                    <div class="sim-metric-lbl">JSON-LD + 2ГИС</div>
-                  </div>
+                <div class="sim-metric">
+                  <div class="sim-metric-val sim-highlight-good">В ответе</div>
+                  <div class="sim-metric-lbl">Алиса и&nbsp;ChatGPT</div>
+                </div>
+                <div class="sim-metric">
+                  <div class="sim-metric-val sim-highlight-good">Валидна</div>
+                  <div class="sim-metric-lbl">JSON-LD + 2ГИС</div>
                 </div>
               </div>
             </div>
           </div>
+        </div>
+      </div>
+
+      <!-- Bottom 3 Pillars (Sergeev Studio 01 / 02 / 03) -->
+      <div class="hero-pillars">
+        <div class="hero-pillar">
+          <span class="pillar-num">01</span>
+          <p class="pillar-text"><strong>Фиксированный объём по&nbsp;договору:</strong> число страниц, валидная разметка JSON-LD и&nbsp;замер «до / после».</p>
+        </div>
+        <div class="hero-pillar">
+          <span class="pillar-num">02</span>
+          <p class="pillar-text"><strong>Чистый быстрый код:</strong> убираем тормоза текущего сайта или собираем новый за&nbsp;5-7 рабочих дней.</p>
+        </div>
+        <div class="hero-pillar">
+          <span class="pillar-num">03</span>
+          <p class="pillar-text"><strong>Бесплатный старт:</strong> проверим ваши запросы в&nbsp;Алисе и&nbsp;ChatGPT до&nbsp;оплаты и&nbsp;покажем, что чинить первым.</p>
         </div>
       </div>
     </div>
@@ -2100,7 +2323,7 @@
     </div>
   </section>
 
-  <!-- SECTION 9: FINAL CTA + ENGINEERING SHEET -->
+  <!-- SECTION 9: FINAL CTA + ENGINEERING SHEET (v3 Signature Detail) -->
   <section class="sec sec-dark" id="scan" aria-labelledby="scan-title">
     <div class="container">
       <div class="scan-grid" data-reveal>
@@ -2119,8 +2342,9 @@
           <div class="scan-sheet">
             <div class="sheet-head">
               <strong>Бланк экспресс-скана</strong>
-              <span class="sheet-code">#AS-GEO</span>
+              <span class="sheet-code" id="sheet-code">#AS-SCAN</span>
             </div>
+
             <form id="scan-form">
               <div class="form-group">
                 <label for="site-url">Адрес вашего сайта (или напишите «сайта пока нет»)</label>
@@ -2143,6 +2367,17 @@
                 </select>
               </div>
 
+              <!-- Dynamic "Что получите на руки" -->
+              <div class="sheet-deliverables" id="deliverables-box">
+                <div class="deliverables-top">
+                  <span class="deliverables-label">Что получите на руки</span>
+                  <span class="deliverables-meta" id="deliverables-meta">0 ₽ · за 15 минут</span>
+                </div>
+                <p class="deliverables-text" id="deliverables-text">Скриншот 2-3 запросов в Алисе Нейро и ChatGPT + 3 главных технических сбоя вашего сайта в Telegram.</p>
+              </div>
+
+              <div class="sheet-perforation" aria-hidden="true"></div>
+
               <div class="tg-preview">
                 <div class="tg-preview-label">Текст сообщения в Telegram @Svroum</div>
                 <pre class="tg-preview-text" id="tg-preview-text"></pre>
@@ -2155,7 +2390,9 @@
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                   </span>
                 </button>
-                <button type="button" id="copy-btn" class="btn btn-plain btn-outline-light">Скопировать текст</button>
+                <button type="button" id="copy-btn" class="btn btn-plain btn-outline-light">
+                  <span class="copy-label" id="copy-label">Скопировать текст</span>
+                </button>
               </div>
               <p id="copy-status" class="status-msg" role="status">Текст заявки скопирован. Можно вставить в&nbsp;чат @Svroum.</p>
             </form>
@@ -2191,7 +2428,7 @@
         reveals.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-      // Reading progress thread (rAF-throttled)
+      // Reading progress thread
       var progressBar = document.getElementById('scroll-progress');
       var ticking = false;
       function updateProgress() {
@@ -2245,7 +2482,7 @@
 
       setTimeout(function () {
         if (!userInteracted) setNeuroMode('after');
-      }, 2600);
+      }, 2400);
       setInterval(function () {
         if (!userInteracted) setNeuroMode(neuroMode === 'after' ? 'before' : 'after');
       }, 6500);
@@ -2273,18 +2510,18 @@
         var ring1 = 8, ring2 = 14;
         for (var i = 0; i < ring1; i++) {
           var a = (i / ring1) * Math.PI * 2;
-          nodes.push({ ox: 0.5 + Math.cos(a) * 0.145, oy: 0.5 + Math.sin(a) * 0.19, r: 2.8, phase: i * 0.7, isBlockedNode: i % 2 === 1 });
+          nodes.push({ ox: 0.5 + Math.cos(a) * 0.14, oy: 0.5 + Math.sin(a) * 0.185, r: 2.8, phase: i * 0.7, isBlockedNode: i % 2 === 1 });
         }
         for (var j = 0; j < ring2; j++) {
           var a2 = (j / ring2) * Math.PI * 2 + 0.15;
-          nodes.push({ ox: 0.5 + Math.cos(a2) * 0.235, oy: 0.5 + Math.sin(a2) * 0.31, r: 2.2, phase: j * 0.5, isBlockedNode: j % 3 !== 0 });
+          nodes.push({ ox: 0.5 + Math.cos(a2) * 0.235, oy: 0.5 + Math.sin(a2) * 0.305, r: 2.2, phase: j * 0.5, isBlockedNode: j % 3 !== 0 });
         }
 
         var sources = [
-          { label: 'Яндекс', rx: 0.14, ry: 0.20, passBefore: true },
-          { label: 'Google', rx: 0.86, ry: 0.22, passBefore: true },
-          { label: 'Алиса', rx: 0.12, ry: 0.52, passBefore: false },
-          { label: 'ChatGPT', rx: 0.16, ry: 0.82, passBefore: false },
+          { label: 'Яндекс', rx: 0.14, ry: 0.19, passBefore: true },
+          { label: 'Google', rx: 0.86, ry: 0.21, passBefore: true },
+          { label: 'Алиса', rx: 0.12, ry: 0.50, passBefore: false },
+          { label: 'ChatGPT', rx: 0.16, ry: 0.81, passBefore: false },
           { label: '2ГИС', rx: 0.85, ry: 0.78, passBefore: false }
         ];
 
@@ -2305,24 +2542,24 @@
 
           var bgGrad = ctx.createRadialGradient(W * 0.5, H * 0.5, 10, W * 0.5, H * 0.5, W * 0.65);
           if (morph > 0.5) {
-            bgGrad.addColorStop(0, '#133227');
-            bgGrad.addColorStop(1, '#091511');
+            bgGrad.addColorStop(0, 'rgba(20, 56, 44, 0.78)');
+            bgGrad.addColorStop(1, 'rgba(7, 17, 14, 0.15)');
           } else {
-            bgGrad.addColorStop(0, '#13242B');
-            bgGrad.addColorStop(1, '#091511');
+            bgGrad.addColorStop(0, 'rgba(20, 38, 46, 0.72)');
+            bgGrad.addColorStop(1, 'rgba(7, 17, 14, 0.15)');
           }
           ctx.fillStyle = bgGrad;
           ctx.fillRect(0, 0, W, H);
 
           var cx = W * 0.5, cy = H * 0.5;
-          var shellRx = W * 0.30, shellRy = H * 0.37;
+          var shellRx = W * 0.28, shellRy = H * 0.35;
 
           ctx.save();
           ctx.beginPath();
           ctx.ellipse(cx, cy, shellRx, shellRy, 0, 0, Math.PI * 2);
           ctx.strokeStyle = morph > 0.5
-            ? 'rgba(134, 239, 172, 0.26)'
-            : 'rgba(248, 113, 113, 0.42)';
+            ? 'rgba(134, 239, 172, 0.28)'
+            : 'rgba(248, 113, 113, 0.44)';
           ctx.lineWidth = morph > 0.5 ? 1.2 : 1.8;
           ctx.setLineDash(morph > 0.5 ? [3, 6] : [8, 5]);
           ctx.stroke();
@@ -2348,16 +2585,16 @@
               var b = pts[j];
               var dx = a.x - b.x, dy = a.y - b.y;
               var dist = Math.sqrt(dx * dx + dy * dy);
-              if (dist < 94) {
-                var alpha = (1 - dist / 94) * 0.34;
+              if (dist < 90) {
+                var alpha = (1 - dist / 90) * 0.34;
                 if (morph < 0.5) {
                   ctx.strokeStyle = (a.isBlockedNode || b.isBlockedNode)
                     ? 'rgba(248, 113, 113, ' + (alpha * 0.82).toFixed(3) + ')'
                     : 'rgba(96, 165, 250, ' + (alpha * 0.88).toFixed(3) + ')';
                 } else {
                   ctx.strokeStyle = ((i + j) % 3 === 0)
-                    ? 'rgba(240, 154, 94, ' + (alpha * 0.9).toFixed(3) + ')'
-                    : 'rgba(134, 239, 172, ' + (alpha * 0.85).toFixed(3) + ')';
+                    ? 'rgba(245, 158, 86, ' + (alpha * 0.92).toFixed(3) + ')'
+                    : 'rgba(134, 239, 172, ' + (alpha * 0.86).toFixed(3) + ')';
                 }
                 ctx.beginPath();
                 ctx.moveTo(a.x, a.y);
@@ -2374,14 +2611,14 @@
             ctx.beginPath();
             ctx.moveTo(sx, sy);
             if (passes) {
-              ctx.strokeStyle = morph > 0.5 ? 'rgba(134, 239, 172, 0.30)' : 'rgba(96, 165, 250, 0.38)';
+              ctx.strokeStyle = morph > 0.5 ? 'rgba(134, 239, 172, 0.32)' : 'rgba(96, 165, 250, 0.38)';
               ctx.lineWidth = 1.3;
               ctx.lineTo(cx, cy);
             } else {
               var angToSrc = Math.atan2(sy - cy, sx - cx);
               var bx = cx + Math.cos(angToSrc) * shellRx;
               var by = cy + Math.sin(angToSrc) * shellRy;
-              ctx.strokeStyle = 'rgba(248, 113, 113, 0.32)';
+              ctx.strokeStyle = 'rgba(248, 113, 113, 0.34)';
               ctx.lineWidth = 1.1;
               ctx.setLineDash([4, 4]);
               ctx.lineTo(bx, by);
@@ -2390,10 +2627,10 @@
             ctx.setLineDash([]);
 
             var pw = 66, ph = 24;
-            ctx.fillStyle = passes ? 'rgba(18, 42, 36, 0.95)' : 'rgba(42, 20, 22, 0.94)';
+            ctx.fillStyle = passes ? 'rgba(14, 34, 28, 0.95)' : 'rgba(42, 20, 22, 0.94)';
             ctx.strokeStyle = morph > 0.5
-              ? 'rgba(134, 239, 172, 0.65)'
-              : (s.passBefore ? 'rgba(96, 165, 250, 0.7)' : 'rgba(248, 113, 113, 0.65)');
+              ? 'rgba(134, 239, 172, 0.68)'
+              : (s.passBefore ? 'rgba(96, 165, 250, 0.72)' : 'rgba(248, 113, 113, 0.68)');
             ctx.lineWidth = 1.1;
             ctx.beginPath();
             if (ctx.roundRect) {
@@ -2422,7 +2659,7 @@
             if (passes) {
               px = sx + (cx - sx) * pl.t;
               py = sy + (cy - sy) * pl.t;
-              ctx.fillStyle = morph > 0.5 ? (s.passBefore ? '#60A5FA' : '#F09A5E') : '#60A5FA';
+              ctx.fillStyle = morph > 0.5 ? (s.passBefore ? '#60A5FA' : '#F59E56') : '#60A5FA';
               ctx.beginPath();
               ctx.arc(px, py, 3.4, 0, Math.PI * 2);
               ctx.fill();
@@ -2441,13 +2678,13 @@
               } else {
                 var k2 = (pl.t - 0.52) / 0.48;
                 var bounceAng = angToSrc + pl.bounceSpread;
-                px = hitX + Math.cos(bounceAng) * 90 * k2;
-                py = hitY + Math.sin(bounceAng) * 90 * k2;
+                px = hitX + Math.cos(bounceAng) * 86 * k2;
+                py = hitY + Math.sin(bounceAng) * 86 * k2;
                 if (k2 < 0.22) {
                   ctx.strokeStyle = 'rgba(248, 113, 113, ' + ((0.22 - k2) * 3.5).toFixed(2) + ')';
                   ctx.lineWidth = 1.4;
                   ctx.beginPath();
-                  ctx.arc(hitX, hitY, 4 + k2 * 34, 0, Math.PI * 2);
+                  ctx.arc(hitX, hitY, 4 + k2 * 32, 0, Math.PI * 2);
                   ctx.stroke();
                 }
                 ctx.fillStyle = 'rgba(248, 113, 113, ' + Math.max(0, 1 - k2 * 1.05).toFixed(2) + ')';
@@ -2465,7 +2702,7 @@
             if (morph < 0.5) {
               ctx.fillStyle = pt.isBlockedNode ? '#F87171' : '#60A5FA';
             } else {
-              ctx.fillStyle = i < ring1 ? '#F09A5E' : '#86EFAC';
+              ctx.fillStyle = i < ring1 ? '#F59E56' : '#86EFAC';
             }
             ctx.fill();
           }
@@ -2474,16 +2711,16 @@
           ctx.beginPath();
           ctx.arc(cx, cy, 24 + pulseWave * 42, 0, Math.PI * 2);
           ctx.strokeStyle = morph > 0.5
-            ? 'rgba(240, 154, 94, ' + ((1 - pulseWave) * 0.48).toFixed(3) + ')'
+            ? 'rgba(245, 158, 86, ' + ((1 - pulseWave) * 0.50).toFixed(3) + ')'
             : 'rgba(96, 165, 250, ' + ((1 - pulseWave) * 0.42).toFixed(3) + ')';
           ctx.lineWidth = 1.6;
           ctx.stroke();
 
           var coreGrad = ctx.createRadialGradient(cx, cy, 4, cx, cy, 34);
           if (morph > 0.5) {
-            coreGrad.addColorStop(0, 'rgba(240, 154, 94, 0.95)');
-            coreGrad.addColorStop(0.55, 'rgba(217, 98, 24, 0.45)');
-            coreGrad.addColorStop(1, 'rgba(217, 98, 24, 0)');
+            coreGrad.addColorStop(0, 'rgba(245, 158, 86, 0.96)');
+            coreGrad.addColorStop(0.55, 'rgba(226, 105, 28, 0.46)');
+            coreGrad.addColorStop(1, 'rgba(226, 105, 28, 0)');
           } else {
             coreGrad.addColorStop(0, 'rgba(96, 165, 250, 0.85)');
             coreGrad.addColorStop(0.55, 'rgba(59, 130, 246, 0.35)');
@@ -2503,14 +2740,14 @@
             if (m === 0) ctx.moveTo(hx, hy); else ctx.lineTo(hx, hy);
           }
           ctx.closePath();
-          ctx.fillStyle = '#0D1E19';
+          ctx.fillStyle = '#07110E';
           ctx.fill();
-          ctx.strokeStyle = morph > 0.5 ? '#F09A5E' : '#60A5FA';
+          ctx.strokeStyle = morph > 0.5 ? '#F59E56' : '#60A5FA';
           ctx.lineWidth = 2;
           ctx.stroke();
 
           ctx.fillStyle = '#FFFFFF';
-          ctx.font = '700 11px Montserrat, Manrope, sans-serif';
+          ctx.font = '800 11px Montserrat, Manrope, sans-serif';
           ctx.textAlign = 'center';
           ctx.textBaseline = 'middle';
           ctx.fillText('САЙТ', cx, cy + 0.5);
@@ -2537,11 +2774,53 @@
         });
       });
 
-      // Live Engineering Sheet Preview & Telegram Builder
+      // Dynamic Engineering Sheet ("Что получите на руки" + Telegram Builder)
+      var DELIVERABLES = {
+        'Бесплатный экспресс-скан': {
+          code: '#AS-SCAN',
+          meta: '0\u00A0₽ · за 15 минут',
+          text: 'Скриншот 2-3 запросов в\u00A0Алисе Нейро и\u00A0ChatGPT + 3 главных технических сбоя вашего сайта в\u00A0Telegram.'
+        },
+        'Акция: Пилот за кейс (25 000 ₽)': {
+          code: '#AS-PILOT',
+          meta: '25\u00A0000\u00A0₽ · 7-10 дней · 50/50',
+          text: 'Замер 15 запросов в\u00A03 ИИ, техчистка и\u00A0пересборка 3 главных страниц с\u00A0JSON-LD, актуализация 2ГИС и\u00A0Яндекс Бизнеса + контрольный замер.'
+        },
+        'Продающий лендинг SEO + GEO (35 000 ₽)': {
+          code: '#AS-LANDING',
+          meta: '35\u00A0000\u00A0₽ · 5-7 дней · 50/50',
+          text: '1 быстрая страница на\u00A0чистом коде (зелёная зона PageSpeed), полная техбаза SEO + GEO, JSON-LD, Метрика и\u00A0заявки в\u00A0Telegram.'
+        },
+        'Простой сайт 5-7 страниц (55 000 ₽)': {
+          code: '#AS-SITE5',
+          meta: '55\u00A0000\u00A0₽ · 10-14 дней · 50/50',
+          text: '5-7 страниц под\u00A0поиск и\u00A0ИИ, валидная разметка JSON-LD, /llms.txt, Метрика, заявки + актуализация 2ГИС и\u00A0Яндекс Бизнеса.'
+        },
+        'Аудит SEO + GEO (25 000 ₽)': {
+          code: '#AS-AUDIT',
+          meta: '25\u00A0000\u00A0₽ · 3-5 дней · зачёт в\u00A0Фундамент',
+          text: 'Таблица замера 15-20 запросов в\u00A03 ИИ, техаудит под\u00A0Яндекс и\u00A0Google, карта топ-10 цитируемых сайтов, план на\u00A090 дней и\u00A0созвон 30 мин.'
+        },
+        'Антисбой: Фундамент (65 000 ₽)': {
+          code: '#AS-BASE',
+          meta: '65\u00A0000\u00A0₽ · 10-14 дней · 50/50',
+          text: 'Полный аудит + техчистка, пересборка 5-7 ключевых страниц под\u00A0поиск и\u00A0ИИ, 2ГИС, Яндекс Бизнес + контрольный замер через 45-60 дней.'
+        },
+        'Антисбой: Рост (55 000 ₽/мес)': {
+          code: '#AS-GROW',
+          meta: '55\u00A0000\u00A0₽ / мес · без годового контракта',
+          text: 'Ежемесячный замер 25-30 запросов в\u00A0ИИ, 3-4 новые/пересобранные страницы, 2-3 действия во\u00A0внешнем контуре и\u00A0подробный отчёт.'
+        }
+      };
+
       var siteInput = document.getElementById('site-url');
       var nicheInput = document.getElementById('niche');
       var serviceSelect = document.getElementById('service-choice');
       var previewBox = document.getElementById('tg-preview-text');
+      var delBox = document.getElementById('deliverables-box');
+      var delMeta = document.getElementById('deliverables-meta');
+      var delText = document.getElementById('deliverables-text');
+      var sheetCode = document.getElementById('sheet-code');
 
       function buildMessage() {
         var site = siteInput ? siteInput.value.trim() : '';
@@ -2550,13 +2829,36 @@
         return 'Здравствуйте, Сергей! Запрос с сайта Антисбой.\nФормат: ' + service + '\nСайт: ' + (site || 'не указан') + '\nУслуга и город: ' + (niche || 'не указаны');
       }
 
+      function updateDeliverables(animate) {
+        if (!serviceSelect || !delBox) return;
+        var info = DELIVERABLES[serviceSelect.value] || DELIVERABLES['Бесплатный экспресс-скан'];
+        if (animate) {
+          delBox.classList.add('is-swapping');
+          setTimeout(function () {
+            if (sheetCode) sheetCode.textContent = info.code;
+            if (delMeta) delMeta.textContent = info.meta;
+            if (delText) delText.textContent = info.text;
+            delBox.classList.remove('is-swapping');
+          }, 140);
+        } else {
+          if (sheetCode) sheetCode.textContent = info.code;
+          if (delMeta) delMeta.textContent = info.meta;
+          if (delText) delText.textContent = info.text;
+        }
+      }
+
       function updatePreview() {
         if (previewBox) previewBox.textContent = buildMessage();
       }
 
       if (siteInput) siteInput.addEventListener('input', updatePreview);
       if (nicheInput) nicheInput.addEventListener('input', updatePreview);
-      if (serviceSelect) serviceSelect.addEventListener('change', updatePreview);
+      if (serviceSelect) {
+        serviceSelect.addEventListener('change', function () {
+          updatePreview();
+          updateDeliverables(true);
+        });
+      }
 
       document.querySelectorAll('[data-select-service]').forEach(function (btn) {
         btn.addEventListener('click', function () {
@@ -2564,10 +2866,12 @@
           if (serviceSelect && val) {
             serviceSelect.value = val;
             updatePreview();
+            updateDeliverables(true);
           }
         });
       });
       updatePreview();
+      updateDeliverables(false);
 
       var form = document.getElementById('scan-form');
       if (form) {
@@ -2580,15 +2884,33 @@
       }
 
       var copyBtn = document.getElementById('copy-btn');
+      var copyLabel = document.getElementById('copy-label');
       var copyStatus = document.getElementById('copy-status');
       if (copyBtn) {
         copyBtn.addEventListener('click', function () {
           var text = buildMessage();
+          function onCopied() {
+            if (copyStatus) copyStatus.classList.add('visible');
+            if (copyLabel) {
+              copyLabel.classList.add('is-swapping');
+              setTimeout(function () {
+                copyLabel.textContent = 'Скопировано';
+                copyLabel.classList.remove('is-swapping');
+              }, 150);
+              setTimeout(function () {
+                copyLabel.classList.add('is-swapping');
+                setTimeout(function () {
+                  copyLabel.textContent = 'Скопировать текст';
+                  copyLabel.classList.remove('is-swapping');
+                }, 150);
+              }, 2600);
+            }
+            setTimeout(function () {
+              if (copyStatus) copyStatus.classList.remove('visible');
+            }, 4000);
+          }
           if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(text).then(function () {
-              copyStatus.classList.add('visible');
-              setTimeout(function () { copyStatus.classList.remove('visible'); }, 4000);
-            });
+            navigator.clipboard.writeText(text).then(onCopied);
           } else {
             var ta = document.createElement('textarea');
             ta.value = text;
@@ -2596,8 +2918,7 @@
             ta.select();
             document.execCommand('copy');
             document.body.removeChild(ta);
-            copyStatus.classList.add('visible');
-            setTimeout(function () { copyStatus.classList.remove('visible'); }, 4000);
+            onCopied();
           }
         });
       }
